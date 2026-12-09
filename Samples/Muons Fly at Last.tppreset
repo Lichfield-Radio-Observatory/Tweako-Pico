@@ -1,0 +1,60 @@
+{
+  "tweako_pico_preset": 1,
+  "program": "Tweako Pico V2.2 (2026-11-19)",
+  "name": "Muons Fly at Last – flight talk",
+  "preset": {
+    "description": "Made from the 'Muons fly at last' presentation of 18 November 2026 (three flights, 15 slides): the same slide order, wording, look and save formats, written for any number of flights. Added for flight talks: a 'Flights at a glance' table of ground and cruise rates and automatic flight conclusions. Untick those two in the slide list to get exactly the 18 November layout.",
+    "title": "Muons fly at last: a PicoMuon on {n_sets_words} flights",
+    "subtitle": "Singapore, Malaysia and London, {month_range}",
+    "presenters": "",
+    "event": "",
+    "footer": "{title}",
+    "credit": "Made with {program}",
+    "theme": [
+      "1F2A44",
+      "1A9E8F",
+      "6B7285"
+    ],
+    "sections": [
+      "title",
+      "diagram",
+      "detector",
+      "rates_table",
+      "flights_table",
+      "per_set",
+      "compare",
+      "pulse_heights",
+      "timing",
+      "conclusions",
+      "thanks"
+    ],
+    "per_set": [
+      "timeseries",
+      "pressure",
+      "altitude",
+      "environment"
+    ],
+    "max_sets": 8,
+    "table_rows": 9,
+    "speaker_notes": true,
+    "auto_conclusions": true,
+    "flight_conclusions": true,
+    "conclusions": [
+      "[Add your own conclusions here]"
+    ],
+    "thanks": [],
+    "custom_slides": [],
+    "outline_title": "Outline",
+    "formats": {
+      "pptx": true,
+      "ppsx": false,
+      "odp": true,
+      "pdf": true,
+      "html": true,
+      "png": true,
+      "docx": true,
+      "odt": false,
+      "rtf": false
+    }
+  }
+}
