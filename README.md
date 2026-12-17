@@ -5,7 +5,7 @@
 Part of the [Lichfield Radio Observatory](https://github.com/Lichfield-Radio-Observatory) software collection.
 Author: Andrew Thornett · Website: [astronomy.me.uk](https://astronomy.me.uk) · Contact: **contact@astronomy.me.uk**
 
-Current version: **V3.8 BETA (9 December 2026)** · Platform: **Windows 10 and Windows 11**
+Current version: **V3.9 BETA (9 December 2026)** · Platform: **Windows 10 and Windows 11**
 
 ---
 
@@ -23,7 +23,7 @@ Tweako Pico is free software: you can redistribute it and/or modify it under the
 
 ## What it does
 
-Tweako Pico reads the data files of the UKRAA PicoMuon detector (SD card, Raspberry Pi and PC logger files) and, from V3.8, of the CosmicWatch Desktop Muon Detector, and turns them into charts, statistics and reports.
+Tweako Pico reads the data files of the UKRAA PicoMuon detector (SD card, Raspberry Pi and PC logger files) and, from V3.9, of the CosmicWatch Desktop Muon Detector, and turns them into charts, statistics and reports.
 
 | Area | Features |
 | --- | --- |
@@ -48,8 +48,8 @@ Download this repository (green **Code** button > **Download ZIP**) and unzip it
 **GNU Radio Companion editions**
 
 1. Install GNU Radio 3.10 for Windows with radioconda.
-2. Open `GRC\Tweako_Pico_V3.8.grc` in GNU Radio Companion and press Execute (F6).
-3. `GRC_small_blocks\Tweako_Pico_V3.8_small_blocks.grc` is the same program split into 146 labelled blocks, for teaching.
+2. Open `GRC\Tweako_Pico_V3.9.grc` in GNU Radio Companion and press Execute (F6).
+3. `GRC_small_blocks\Tweako_Pico_V3.9_small_blocks.grc` is the same program split into 146 labelled blocks, for teaching.
 
 See `README.txt` for more, including installing on a computer with no internet.
 
@@ -61,7 +61,7 @@ See `README.txt` for more, including installing on a computer with no internet.
 | `GRC` | GNU Radio Companion edition (the whole program is stored inside the flowgraph) |
 | `GRC_small_blocks` | GNU Radio Companion edition in 146 labelled blocks |
 | `Samples` | Example archive of three flights, a presentation preset and an example talk |
-| `Tweako_Pico_V3.8_Manual.docx` / `.pdf` | User manual |
+| `Tweako_Pico_V3.9_Manual.docx` / `.pdf` | User manual |
 | `README.txt` | Installation notes and version history |
 | `LICENSE` | GNU AGPL-3.0 |
 

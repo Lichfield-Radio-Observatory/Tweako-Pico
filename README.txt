@@ -1,5 +1,5 @@
-Tweako Pico V3.8 BETA  (9 December 2026)
-A data workbench for the UKRAA PicoMuon and CosmicWatch muon detectors
+Tweako Pico V3.9 BETA  (9 December 2026)
+A data workbench for muon detectors such as the CosmicWatch and the UKRAA PicoMuon
 Author: Andrew Thornett
 Copyright (c) 2026 Andrew Thornett.
 Free software under the GNU Affero General Public License, version 3
@@ -17,18 +17,18 @@ PLATFORM
   Designed to run under Windows 10 and Windows 11.
 
 CONTENTS
-  GRC\Tweako_Pico_V3.8.grc          GNU Radio Companion edition (the whole
+  GRC\Tweako_Pico_V3.9.grc          GNU Radio Companion edition (the whole
                                     program is stored inside the flowgraph)
-  Standalone\Tweako_Pico_V3.8.py    Standalone edition
-  GRC_small_blocks\Tweako_Pico_V3.8_small_blocks.grc
+  Standalone\Tweako_Pico_V3.9.py    Standalone edition
+  GRC_small_blocks\Tweako_Pico_V3.9_small_blocks.grc
                                     GRC edition split into 146 labelled
                                     program blocks, for teaching
   Standalone\Run Tweako Pico.bat    double-click to start the Standalone edition
   Standalone\Make offline install archive.bat
                                     makes a ZIP with Python and every package
                                     for a computer with no internet
-  Tweako_Pico_V3.8_Manual.docx      user manual (Word)
-  Tweako_Pico_V3.8_Manual.pdf       user manual (PDF)
+  Tweako_Pico_V3.9_Manual.docx      user manual (Word)
+  Tweako_Pico_V3.9_Manual.pdf       user manual (PDF)
   Samples\Three flights Oct-Nov 2026.tweako   example archive (3 flights,
                                     every event stored)
   Samples\Muons Fly at Last.tppreset  the built-in "Muons Fly at Last"
@@ -52,7 +52,7 @@ STANDALONE EDITION
 GRC EDITION
   1. Install GNU Radio 3.10 for Windows with radioconda.
   2. Start GNU Radio Companion from the Start menu, open
-     GRC\Tweako_Pico_V3.8.grc and press Execute (F6).
+     GRC\Tweako_Pico_V3.9.grc and press Execute (F6).
   3. Use the buttons: Open Tweako Pico / Open PicoMuon files /
      Open an archive / Show program and log folder. Tweako Pico opens in
      its own window; its program file and log are kept in
@@ -70,7 +70,7 @@ OFFLINE INSTALLATION (no internet on the target computer)
      downloads need the internet.
 
 GRC SMALL BLOCKS EDITION (for teaching)
-  Open GRC_small_blocks\Tweako_Pico_V3.8_small_blocks.grc in GNU Radio
+  Open GRC_small_blocks\Tweako_Pico_V3.9_small_blocks.grc in GNU Radio
   Companion. Every Embedded Python Block holds one numbered part of the
   program (its name and the note under it say what it does); double-click
   a block and choose Open in Editor to read the code. Start with
@@ -117,6 +117,18 @@ DEVELOPMENT HISTORY AND ACKNOWLEDGEMENTS
   No code from any of them is included. Data services: Open-Meteo,
   NMDB (Oulu neutron monitor), OpenSky Network.
   The analyses follow published methods - see section 14 of the manual.
+
+NEW IN V3.9 (details in section 12p of the manual)
+  * Written for muon detectors in general - the CosmicWatch Desktop Muon
+    Detector and the UKRAA PicoMuon - not the PicoMuon alone.
+  * Help > About the CosmicWatch detector (before About the PicoMuon
+    detector): what a CosmicWatch is, what one detector counts, and why
+    coincidence needs two detectors linked by their cable, with a diagram.
+  * Presentations from CosmicWatch data sets explain the CosmicWatch and
+    coincidence with two detectors (and how many sets were recorded in
+    coincidence mode); the PicoMuon diagram is shown only when PicoMuon
+    data sets are used too; the default title names the detectors used.
+  * Manual section 1.2 describes the CosmicWatch first, then the PicoMuon.
 
 NEW IN V3.8 (details in section 12o of the manual)
   * CosmicWatch Desktop Muon Detector files are read as well as PicoMuon
@@ -399,6 +411,8 @@ NEW IN V2.0 (details in section 12a of the manual)
 
 VERSION HISTORY
   V3.8  9 Dec 2026   CosmicWatch files read; recording type; chance-aware gaps.
+  V3.9  9 Dec 2026   Muon detectors in general: About the CosmicWatch; CosmicWatch
+                     and coincidence slides in presentations; manual 1.2.
   V3.7  8 Dec 2026   Flightradar24 KML; track files recognised; BETA disclaimer.
   V3.6  29 Nov 2026  Zoom corrected (Home, reset, numbers on log axes).
   V3.5  28 Nov 2026  Zoom and pan on every chart.
