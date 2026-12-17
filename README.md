@@ -23,7 +23,7 @@ Tweako Pico is free software: you can redistribute it and/or modify it under the
 
 ## What it does
 
-Tweako Pico reads the data files of the UKRAA PicoMuon detector (SD card, Raspberry Pi and PC logger files) and, from V3.9, of the CosmicWatch Desktop Muon Detector, and turns them into charts, statistics and reports.
+Tweako Pico reads the data files of the UKRAA PicoMuon detector (SD card, Raspberry Pi and PC logger files) and, from V3.8, of the CosmicWatch Desktop Muon Detector (V3.9 adds a CosmicWatch help page and presentation slides explaining the detector and coincidence mode, which needs two detectors), and turns them into charts, statistics and reports.
 
 | Area | Features |
 | --- | --- |
